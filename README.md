@@ -2,7 +2,7 @@
 
 My daily LeetCode progress.
 
-I also practise machine learning problems in [tensortonic](tensortonic/README.md).
+My machine learning solutions from TensorTonic are in [tensor-tonic-solutions](https://github.com/Pallavi-Pandey/tensor-tonic-solutions).
 
 | Date | Problem | Difficulty | Topics | Solution |
 |---|---|---|---|---|
