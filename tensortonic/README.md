@@ -4,10 +4,11 @@ Machine learning problems from [TensorTonic](https://www.tensortonic.com/problem
 
 | Date | Problem | Topics | Solution |
 |---|---|---|---|
+| 2027-01-02 | [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose) | Linear Algebra | [Python](matrix-transpose/solution.py) |
 
 ## Up next
 
-- [ ] [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose)
+- [x] [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose)
 - [ ] [Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy)
 - [ ] [Sample Variance and Standard Deviation](https://www.tensortonic.com/problems/sample-var-std)
 - [ ] [Gradient Descent for a 1D Quadratic](https://www.tensortonic.com/problems/gradient-descent-quadratic)
