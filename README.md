@@ -2,7 +2,12 @@
 
 My daily LeetCode progress.
 
-My machine learning solutions from TensorTonic are in [tensor-tonic-solutions](https://github.com/Pallavi-Pandey/tensor-tonic-solutions).
+## My other practice repos
+
+- [neetcode-submissions](https://github.com/Pallavi-Pandey/neetcode-submissions): data structures and algorithms problems from NeetCode
+- [tensor-tonic-solutions](https://github.com/Pallavi-Pandey/tensor-tonic-solutions): machine learning problems from TensorTonic
+
+## Progress
 
 | Date | Problem | Difficulty | Topics | Solution |
 |---|---|---|---|---|
