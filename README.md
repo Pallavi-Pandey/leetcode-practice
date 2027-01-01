@@ -2,6 +2,8 @@
 
 My daily LeetCode progress.
 
+I also practise machine learning problems in [tensortonic](tensortonic/README.md).
+
 | Date | Problem | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 2027-01-01 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | [Python](solutions/278-first-bad-version/solution.py) |
