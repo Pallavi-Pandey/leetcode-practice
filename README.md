@@ -12,6 +12,7 @@ My daily LeetCode progress.
 | Date | Problem | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 2027-01-01 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | [Python](solutions/278-first-bad-version/solution.py) |
+| 2027-01-02 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | Hash Table, String | [Python](solutions/1796-second-largest-digit-in-a-string/solution.py) |
 
 ## Adding a problem
 
